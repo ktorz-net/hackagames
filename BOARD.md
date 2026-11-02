@@ -36,6 +36,14 @@ Align Hackagames with hackapy0.5.1
 [ ] Automatic test of shell commands (with input/output)
 
 
+## Multi-Procol solution
+
+- [ ] Compatible Agent2Agent
+- [ ] Compatible MCP
+- [ ] Compatible Zenoh
+- [ ] ...
+
+
 ## Game Cofee Fleet
 
 A Pick and Delivery under uncertainty...
