@@ -42,6 +42,8 @@ hacka-tictactoe-launch = "hackagames:tictactoe.launch"
 hacka-tictactoe-connect = "hackagames:tictactoe.shell.connect"
 hacka-tictactoe-firstBot = "hackagames:tictactoe.firstBot.connect"
 
+hacka-pendulum-play = "hackagames:pendulum.play"
+
 hacka-zombb-play = "hackagames:zombb.play"
 hacka-zombb-launch = "hackagames:zombb.launch"
 hacka-zombb-connect = "hackagames:zombb.connect"
